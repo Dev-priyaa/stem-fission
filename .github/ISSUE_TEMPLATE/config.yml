@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security bug
+    url: https://bugbounty.meta.com/
+    about: Report security bugs to Meta's bounty program. Do not file a public issue.

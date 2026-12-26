@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stem-fission"
+version = "1.0.0"
+description = "Separates music into vocals, drums, bass and other instruments"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE_PupuM2D"]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.11",
+    "torchaudio>=2.11",
+    "torchcodec>=1.0",
+]
+
+[project.scripts]
+stem-fission = "stem_fission.cli:main"
+
+[project.urls]
+Repository = "https://github.com/facebookresearch/stem-fission"
+
+[tool.setuptools]
+packages = ["stem_fission"]
