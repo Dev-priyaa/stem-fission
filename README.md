@@ -27,9 +27,13 @@ This repository contains the reference inference code for the model. However, in
 
 Stem Fission needs Python 3.11 or later. A GPU is strongly recommended.
 
+Install the command-line tool with [uv](https://docs.astral.sh/uv/getting-started/installation/). This example uses Python 3.12.
+
 ```bash
-pip install git+https://github.com/facebookresearch/stem-fission
+uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission
 ```
+
+If your shell can't find `stem-fission`, run `uv tool update-shell` and restart your shell.
 
 WAV files work out of the box. To read other formats, such as FLAC and MP3, please install the system libraries required for
 [TorchCodec](https://github.com/meta-pytorch/torchcodec#installing-torchcodec).
@@ -57,6 +61,12 @@ stem-fission vocals.wav --model dereverb-v1-Large
 `stem-fission --help` lists all options.
 
 ## Programmatic Usage
+
+To use Stem Fission in Python, run `uv add` in your project directory.
+
+```bash
+uv add git+https://github.com/facebookresearch/stem-fission
+```
 
 ```python
 from stem_fission import StemSeparator, load_audio, save_wav
